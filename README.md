@@ -1,6 +1,6 @@
 # Finance Data Analytics Project
 
-A comprehensive financial analysis project analyzing historical stock market data for six major US banks (Bank of America, Citigroup, Goldman Sachs, JPMorgan Chase, Morgan Stanley, and Wells Fargo).
+A comprehensive financial analysis project analyzing historical stock market data for six major US banks (Bank of America, Citigroup, Goldman Sachs, JPMorgan Chase, Morgan Stanley, and Wells Fargo). It was a training project I worked on before and the notebooks are not mine , they are writen by the instructors of the course
 
 ## Project Overview
 
